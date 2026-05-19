@@ -1,0 +1,35 @@
+Watching for file changes with StatReloader
+[19/May/2026 19:33:22] "GET / HTTP/1.1" 200 1072
+[19/May/2026 19:33:22,136] - Broken pipe from ('127.0.0.1', 63478)
+[19/May/2026 19:34:33] "GET / HTTP/1.1" 200 1072
+Not Found: /favicon.ico
+[19/May/2026 19:34:33] "GET /favicon.ico HTTP/1.1" 404 2739
+[19/May/2026 19:35:50] "POST / HTTP/1.1" 200 1129
+C:\Users\This PC\Desktop\PELEC_HANDS_ON_QUIZZES\PELEC_QUIZ_2\events\forms.py changed, reloading.
+Watching for file changes with StatReloader
+[19/May/2026 19:39:33] "GET / HTTP/1.1" 200 2637
+[19/May/2026 19:39:33] "GET /static/events/styles.css HTTP/1.1" 200 3730
+[19/May/2026 19:39:33,758] - Broken pipe from ('127.0.0.1', 63686)
+[19/May/2026 19:39:33,796] - Broken pipe from ('127.0.0.1', 63687)
+[19/May/2026 19:39:58] "GET / HTTP/1.1" 200 2637
+[19/May/2026 19:39:59] "GET /static/events/styles.css HTTP/1.1" 200 3730
+[19/May/2026 19:41:37] "GET / HTTP/1.1" 200 2637
+[19/May/2026 19:41:37] "GET /static/events/styles.css HTTP/1.1" 304 0
+[19/May/2026 19:41:51] "POST / HTTP/1.1" 200 4362
+[19/May/2026 19:41:51] "GET /static/events/styles.css HTTP/1.1" 200 6036
+[19/May/2026 19:41:52] "GET /static/events/styles.css HTTP/1.1" 200 6036
+[19/May/2026 19:41:52] "GET / HTTP/1.1" 200 3645
+[19/May/2026 19:41:52,770] - Broken pipe from ('127.0.0.1', 63732)
+[19/May/2026 19:41:52,775] - Broken pipe from ('127.0.0.1', 63733)
+[19/May/2026 19:42:04] "POST / HTTP/1.1" 200 4362
+[19/May/2026 19:42:05] "GET /static/events/styles.css HTTP/1.1" 304 0
+[19/May/2026 19:43:14] "GET / HTTP/1.1" 200 2297
+[19/May/2026 19:43:14] "GET /static/events/styles.css HTTP/1.1" 200 2923
+[19/May/2026 19:43:14,121] - Broken pipe from ('127.0.0.1', 63748)
+[19/May/2026 19:43:14,157] - Broken pipe from ('127.0.0.1', 63749)
+[19/May/2026 19:51:25] "GET / HTTP/1.1" 200 2297
+[19/May/2026 19:51:25] "GET /static/events/styles.css HTTP/1.1" 200 2923
+[19/May/2026 19:55:33] "GET /static/events/styles.css HTTP/1.1" 200 2923
+[19/May/2026 19:55:33,885] - Broken pipe from ('127.0.0.1', 63838)
+[19/May/2026 19:56:05] "GET / HTTP/1.1" 200 2297
+[19/May/2026 19:56:05] "GET /static/events/styles.css HTTP/1.1" 200 2923
